@@ -1,0 +1,10 @@
+[
+{"capability":"code","source":"github tamken-project-importer","outcome":"migrate","status":"verified","next_action":"none"},
+{"capability":"schema","source":"drizzle 0007","outcome":"migrate","status":"verified","next_action":"none"},
+{"capability":"records","source":"data/*.csv","outcome":"migrate","status":"verified","next_action":"none (106 catalog, 63 customers, 3151 messages, 2 quotes, 475 button locks, 1 setting)"},
+{"capability":"uploaded files","source":"data/files/crm-attachments","outcome":"migrate","status":"verified","next_action":"old signed media links in messages point to old backend"},
+{"capability":"auth","source":"shared dashboard password","outcome":"keep","status":"verified","next_action":"none"},
+{"capability":"bot endpoints /api/public/*","source":"n8n","outcome":"keep","status":"pending","next_action":"point n8n to new published URL after publish"},
+{"capability":"secrets","source":"DASHBOARD_PASSWORD, BOT_INGEST_SECRET","outcome":"keep","status":"verified","next_action":"GITHUB_API_KEY only if backup job is needed"},
+{"capability":"cutover","source":"workflow-whisperer-36.lovable.app","outcome":"pending","status":"pending","next_action":"publish, update n8n URLs, Vercel proxy, Android app host"}
+]
