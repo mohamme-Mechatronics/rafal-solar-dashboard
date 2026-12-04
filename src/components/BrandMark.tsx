@@ -1,6 +1,7 @@
 // Rafal logo (crimson lockup), used in the login card and app header.
-import logo from "@/assets/rafal-logo.png.asset.json";
+// Served from public/brand/ so it travels with the repository to any hosting.
+const LOGO_URL = "/brand/rafal-logo.png";
 
 export function BrandMark({ className = "" }: { className?: string; compact?: boolean }) {
-  return <img src={logo.url} alt="رافال للطاقة المتجددة" className={`w-auto object-contain dark:brightness-125 ${className}`} />;
+  return <img src={LOGO_URL} alt="رافال للطاقة المتجددة" className={`w-auto object-contain dark:brightness-125 ${className}`} />;
 }
